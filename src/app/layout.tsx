@@ -7,6 +7,7 @@ import { ServiceWrapper } from "@/components/ServiceWrapper";
 import Tag from "@/tag/Tag";
 import { getVisualEditScript } from "@/utils/visual-edit-script";
 import { Archivo } from "next/font/google";
+import { Raleway } from "next/font/google";
 
 
 
@@ -15,7 +16,11 @@ export const metadata: Metadata = {
   description: 'Elite janitorial and cleaning consultancy services for corporate and residential spaces.',
 };
 
-const archivo = Archivo({ variable: "--font-archivo", subsets: ["latin"] });
+
+const raleway = Raleway({
+  variable: "--font-raleway",
+  subsets: ["latin"],
+});
 
 export default function RootLayout({
   children,
@@ -25,7 +30,7 @@ export default function RootLayout({
   return (
     <html lang="en" suppressHydrationWarning>
       <ServiceWrapper>
-        <body className={`${archivo.variable} antialiased`}>
+        <body className={`${raleway.variable} antialiased`}>
           <Tag />
           {children}
           <script
