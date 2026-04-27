@@ -46,7 +46,7 @@ export default function LandingPage() {
       background={{ variant: "gradient-bars" }}
       title="Excellence in Cleaning & Consultancy."
       description="De-cleaners Consult Pro Nig Ltd provides elite janitorial and cleaning consultancy services for corporate and residential spaces."
-      imageSrc="http://img.b2bpic.net/free-photo/volunteering-organization-holding-books-donations_23-2148687350.jpg"
+      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AXinbtJwICPxaCbHZbVHik8etu/uploaded-1777292734310-3a1hioh4.jpg"
       imageAlt="Cleaning professionals at work"
       mediaAnimation="slide-up"
       avatars={[
