@@ -60,7 +60,7 @@ export default function LandingPage() {
       }}
       title="Excellence in Cleaning & Consultancy."
       description="De-cleaners Consult Pro Nig Ltd provides elite janitorial and cleaning consultancy services for corporate and residential spaces."
-      imageSrc="http://img.b2bpic.net/free-photo/volunteering-organization-holding-books-donations_23-2148687350.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/volunteering-organization-holding-books-donations_23-2148687350.jpg?_wi=1"
       imageAlt="Cleaning professionals at work"
       mediaAnimation="slide-up"
       avatars={[
@@ -153,7 +153,7 @@ export default function LandingPage() {
             imageSrc: "http://img.b2bpic.net/free-photo/housework-woman-looking-busy-while-cleaning-kitchen_259150-59483.jpg",
             imageAlt: "Deep cleaning detail",
           },
-          imageSrc: "http://img.b2bpic.net/free-photo/volunteering-organization-holding-books-donations_23-2148687350.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/volunteering-organization-holding-books-donations_23-2148687350.jpg?_wi=2",
           imageAlt: "deep cleaning residential service",
         },
         {
@@ -181,7 +181,7 @@ export default function LandingPage() {
             imageSrc: "http://img.b2bpic.net/free-photo/man-servant-washing-windows_23-2149530874.jpg",
             imageAlt: "Facade cleaning",
           },
-          imageSrc: "http://img.b2bpic.net/free-photo/arrangement-with-cleaning-products-gloves-basin_23-2148260825.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/arrangement-with-cleaning-products-gloves-basin_23-2148260825.jpg?_wi=1",
           imageAlt: "deep cleaning residential service",
         },
       ]}
@@ -205,7 +205,7 @@ export default function LandingPage() {
           price: "$15",
           rating: 5,
           reviewCount: "120",
-          imageSrc: "http://img.b2bpic.net/free-photo/arrangement-with-cleaning-products-gloves-basin_23-2148260825.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/arrangement-with-cleaning-products-gloves-basin_23-2148260825.jpg?_wi=2",
         },
         {
           id: "2",
